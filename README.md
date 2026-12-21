@@ -235,3 +235,9 @@ commit whose local checks would have failed.
 ## License
 
 Site code: [Apache-2.0](LICENSE). Wiki content: CC BY-SA, © its contributors.
+
+## Dim Sum condition
+
+The dim sum code (the dim sum surprise, its switch and the dim sum release code
+names) can never be turned off and may not be modified, removed or bypassed
+without written permission. See `LICENSE`.
